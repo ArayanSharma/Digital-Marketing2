@@ -42,13 +42,13 @@ const AwardsSection = () => {
   return (
     <section className="awards-section">
 
-      {/* Background Glow */}
+      
       <div className="awards-glow awards-glow-left"></div>
       <div className="awards-glow awards-glow-right"></div>
 
       <div className="awards-container">
 
-        {/* Heading */}
+        
         <div className="awards-heading">
 
         
@@ -59,7 +59,7 @@ const AwardsSection = () => {
 
         </div>
 
-        {/* Swiper */}
+       
         <Swiper
           modules={[
             Autoplay,
@@ -106,14 +106,14 @@ const AwardsSection = () => {
 
               <div className="award-card">
 
-                {/* Animated Border */}
+              
                 <div className="award-border"></div>
 
 
-                {/* Shine Effect */}
+              
                 <div className="card-shine"></div>
 
-                {/* Image */}
+              
                 <div className="award-image-wrap">
 
                   <img

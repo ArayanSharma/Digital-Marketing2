@@ -20,15 +20,12 @@ import AdminPrivateRoute from './admin/AdminPrivateRoute';
 import ReviewDetails from './admin/ReviewDetails';
 import ContactDetails from './admin/ContactDetails';
 
-/**
- * App Component
- * Main routing configuration for user and admin sections
- */
+
 const App = () => {
   return (
     <BrowserRouter>
       <Routes>
-        {/* User Routes */}
+        
         <Route path="/" element={<UserLayout />}>
           <Route index element={<Home />} />
           <Route path="about" element={<About />} />
@@ -39,7 +36,7 @@ const App = () => {
           <Route path="careers" element={<Career />} />
         </Route>
 
-        {/* Admin Routes */}
+     
         <Route path="/admin" element={<AdminLogin />} />
         <Route element={<AdminPrivateRoute />}>
           <Route path="/admin/dashboard" element={<AdminDashboard />}>

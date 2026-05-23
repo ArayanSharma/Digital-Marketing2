@@ -1,9 +1,12 @@
 import express from "express";
-import { Contactus , Reviews} from "../Controllers/ContactController.js";
+import { submitContact, submitReview } from "../Controllers/ContactController.js";
 
 const router = express.Router();
 
-router.post("/contact", Contactus);
-router.post("/review", Reviews);
+// Contact submission endpoint
+router.post("/contact", submitContact);
+
+// Review submission endpoint
+router.post("/review", submitReview);
 
 export default router;

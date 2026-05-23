@@ -1,12 +1,15 @@
 import mongoose from 'mongoose';
 
+/**
+ * Initialize MongoDB database connection
+ * Connects to the database using the MONGO_URI environment variable
+ */
 const connectDB = async () => {
   try {
-    console.log('Connecting to:', process.env.MONGO_URI); // temp debug line
     await mongoose.connect(process.env.MONGO_URI);
-    console.log(' MongoDB connected');
+    console.log('✓ MongoDB connected successfully');
   } catch (error) {
-    console.error(' MongoDB connection failed:', error.message);
+    console.error('✗ MongoDB connection failed:', error.message);
     process.exit(1);
   }
 };
