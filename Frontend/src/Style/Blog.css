@@ -1,0 +1,470 @@
+
+
+
+
+.blog-hero {
+  width: 100%;
+  height: 320px;
+  background: url("../assets/banner5.webp")
+    center center/cover no-repeat;
+  position: relative;
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+ 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.blog-hero-inner {
+  text-align: center;
+}
+
+.blog-hero-inner h1 {
+  font-size: 72px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 20px;
+}
+
+.breadcrumb {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.slash {
+  color: #f4b942;
+}
+
+/* BLOG SECTION */
+
+.blog-section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 90px 20px;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.heading h2 {
+  font-size: 64px;
+  font-weight: 800;
+  color: #111;
+}
+
+.heading span {
+  color: #111;
+}
+
+.underline {
+  width: 110px;
+  height: 4px;
+  background: #f4b942;
+  margin: 18px auto 0;
+  position: relative;
+}
+
+.underline::before,
+.underline::after {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 4px;
+  background: #f4b942;
+  top: 0;
+}
+
+.underline::before {
+  left: -30px;
+}
+
+.underline::after {
+  right: -30px;
+}
+
+/* GRID */
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 45px;
+}
+
+/* CARD */
+
+.blog-card {
+  position: relative;
+  opacity: 1;
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+
+.blog-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* IMAGE */
+
+.blog-image {
+  overflow: hidden;
+}
+
+.blog-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.blog-card:hover img {
+  transform: scale(1.08);
+}
+
+/* CONTENT */
+
+.blog-content {
+  display: flex;
+  gap: 22px;
+  margin-top: 20px;
+  position: relative;
+}
+
+/* DATE */
+
+.date-box {
+  min-width: 62px;
+  height: 62px;
+  background: #f4b942;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  z-index: 2;
+}
+
+.date {
+  font-size: 25px;
+  line-height: 1;
+}
+
+.month {
+  font-size: 14px;
+}
+
+/* TEXT */
+
+.content {
+  padding-bottom: 40px;
+}
+
+.author {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 14px;
+  line-height: 1.7;
+}
+
+.content h3 {
+  font-size: 36px;
+  line-height: 1.2;
+  color: #222;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.blog-card:hover h3 {
+  color: #f4b942;
+}
+
+.desc {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* LINE */
+
+.line {
+  position: absolute;
+  width: 1px;
+  background: #cccccc;
+  height: 260px;
+  left: 30px;
+  top: 270px;
+}
+
+.dot {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #f4b942;
+  border-radius: 50%;
+  left: 24px;
+  bottom: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .blog-hero {
+    height: 240px;
+  }
+
+  .blog-hero-inner h1 {
+    font-size: 48px;
+  }
+
+  .breadcrumb {
+    font-size: 18px;
+  }
+
+  .heading h2 {
+    font-size: 46px;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .content h3 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .blog-hero-inner h1 {
+    font-size: 38px;
+  }
+
+  .heading h2 {
+    font-size: 36px;
+  }
+
+  .content h3 {
+    font-size: 24px;
+  }
+
+  .line {
+    height: 240px;
+  }
+}
+
+
+
+
+/* FeaturedIn.css */
+.featured-section {
+  background: #000;
+  padding: 56px 24px;
+  text-align: center;
+}
+
+.featured-title {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+
+.featured-subtitle {
+  color: #9ca3af;
+  font-size: 14px;
+  margin: 0 0 22px;
+}
+
+.featured-line {
+  width: 64px;
+  height: 2px;
+  background: #facc15;
+  margin: 0 auto 36px;
+  border-radius: 999px;
+}
+
+.featured-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.featured-track {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  align-items: center;
+}
+
+.featured-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  min-height: 132px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.featured-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+  transform: translateY(-2px);
+}
+
+.logo-indiatoday,
+.logo-silicon,
+.logo-midday {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.india-text,
+.today-text,
+.silicon-dark,
+.silicon-red,
+.mid-blue,
+.mid-dot,
+.day-blue,
+.logo-telegraph {
+  line-height: 1;
+}
+
+.logo-indiatoday {
+  gap: 2px;
+  position: relative;
+}
+
+.india-text {
+  font-size: 28px;
+  font-weight: 900;
+  color: #1f2937;
+  letter-spacing: -0.04em;
+}
+
+.today-text {
+  font-size: 28px;
+  font-weight: 900;
+  color: #1f2937;
+  letter-spacing: -0.04em;
+}
+
+.in-badge {
+  margin-left: 4px;
+  background: #dc2626;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 900;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+.logo-telegraph {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 31px;
+  font-style: italic;
+  font-weight: 700;
+  color: #111827;
+  text-align: center;
+}
+
+.logo-silicon {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+}
+
+.silicon-dark {
+  color: #1f2937;
+}
+
+.silicon-red {
+  color: #dc2626;
+}
+
+.logo-midday {
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+}
+
+.mid-blue,
+.day-blue {
+  color: #2563eb;
+}
+
+.mid-dot {
+  color: #9ca3af;
+  margin: 0 2px;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.4);
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  width: 22px;
+  background: #fff;
+}
+
+@media (max-width: 900px) {
+  .featured-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .featured-section {
+    padding: 42px 16px;
+  }
+
+  .featured-title {
+    font-size: 18px;
+  }
+
+  .featured-track {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-card {
+    min-height: 110px;
+  }
+
+  .logo-telegraph {
+    font-size: 26px;
+  }
+
+  .logo-midday {
+    font-size: 30px;
+  }
+}

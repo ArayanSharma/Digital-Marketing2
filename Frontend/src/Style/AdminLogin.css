@@ -1,0 +1,204 @@
+
+
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+ 
+      /* Main Container */
+
+      .admin-login-container{
+        width:100%;
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        position:relative;
+        overflow:hidden;
+        background:
+        radial-gradient(circle at top left,#2563eb 0%,transparent 30%),
+        radial-gradient(circle at bottom right,#7c3aed 0%,transparent 30%),
+        #0f172a;
+      }
+
+      /* Animated Glow */
+
+      .admin-login-container::before{
+        content:'';
+        position:absolute;
+        width:400px;
+        height:400px;
+        background:rgba(37,99,235,0.25);
+        border-radius:50%;
+        top:-120px;
+        left:-120px;
+        filter:blur(120px);
+        animation:floatOne 8s infinite alternate ease-in-out;
+      }
+
+      .admin-login-container::after{
+        content:'';
+        position:absolute;
+        width:400px;
+        height:400px;
+        background:rgba(168,85,247,0.25);
+        border-radius:50%;
+        bottom:-120px;
+        right:-120px;
+        filter:blur(120px);
+        animation:floatTwo 10s infinite alternate ease-in-out;
+      }
+
+      @keyframes floatOne{
+        from{
+          transform:translateY(0px);
+        }
+        to{
+          transform:translateY(40px);
+        }
+      }
+
+      @keyframes floatTwo{
+        from{
+          transform:translateY(0px);
+        }
+        to{
+          transform:translateY(-40px);
+        }
+      }
+
+      /* Login Card */
+
+      .admin-login-form{
+        width:420px;
+        padding:45px;
+        border-radius:28px;
+        background:rgba(255,255,255,0.10);
+        border:1px solid rgba(255,255,255,0.12);
+        backdrop-filter:blur(20px);
+        box-shadow:0 15px 40px rgba(0,0,0,0.35);
+        position:relative;
+        z-index:10;
+        animation:fadeIn 1s ease;
+      }
+
+      @keyframes fadeIn{
+        from{
+          opacity:0;
+          transform:translateY(40px);
+        }
+        to{
+          opacity:1;
+          transform:translateY(0);
+        }
+      }
+
+      /* Logo */
+
+      .admin-logo{
+        display:flex;
+        justify-content:center;
+        margin-bottom:20px;
+      }
+
+      .admin-logo img{
+        width:95px;
+        height:95px;
+        border-radius:50%;
+        background:white;
+        padding:8px;
+        border:4px solid rgba(255,255,255,0.15);
+      }
+
+      /* Heading */
+
+      .admin-login-form h2{
+        text-align:center;
+        font-size:38px;
+        font-weight:800;
+        color:white;
+        margin-bottom:10px;
+      }
+
+      .subtitle{
+        text-align:center;
+        color:#cbd5e1;
+        margin-bottom:30px;
+        font-size:15px;
+      }
+
+      /* Error */
+
+      .error{
+        background:rgba(239,68,68,0.12);
+        color:#fecaca;
+        border:1px solid rgba(239,68,68,0.25);
+        padding:12px;
+        border-radius:14px;
+        margin-bottom:20px;
+        text-align:center;
+        font-size:14px;
+      }
+
+      /* Inputs */
+
+      .input-group{
+        margin-bottom:22px;
+      }
+
+      .input-group input{
+        width:100%;
+        padding:16px 18px;
+        border:none;
+        outline:none;
+        border-radius:16px;
+        background:rgba(255,255,255,0.12);
+        color:white;
+        font-size:15px;
+        border:1px solid transparent;
+        transition:0.3s;
+      }
+
+      .input-group input::placeholder{
+        color:#cbd5e1;
+      }
+
+      .input-group input:focus{
+        border:1px solid #3b82f6;
+        background:rgba(255,255,255,0.16);
+        box-shadow:0 0 20px rgba(59,130,246,0.35);
+      }
+
+      /* Button */
+
+      .admin-login-form button{
+        width:100%;
+        padding:16px;
+        border:none;
+        border-radius:16px;
+        background:linear-gradient(135deg,#2563eb,#7c3aed);
+        color:white;
+        font-size:17px;
+        font-weight:600;
+        cursor:pointer;
+        transition:0.3s;
+        margin-top:5px;
+      }
+
+      .admin-login-form button:hover{
+        transform:translateY(-3px);
+        box-shadow:0 12px 24px rgba(59,130,246,0.35);
+      }
+
+      /* Responsive */
+
+      @media(max-width:500px){
+
+        .admin-login-form{
+          width:92%;
+          padding:30px;
+        }
+
+        .admin-login-form h2{
+          font-size:30px;
+        }
+
+      }

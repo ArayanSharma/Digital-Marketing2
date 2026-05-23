@@ -1,0 +1,479 @@
+
+/* =========================
+   SECTION
+========================= */
+
+.awards-section {
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 7rem 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff 0%,
+      #f9fafb 50%,
+      #fff7d6 100%
+    );
+}
+
+/* =========================
+   GLOW
+========================= */
+
+.awards-glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  filter: blur(120px);
+
+  opacity: 0.35;
+}
+
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.awards-container {
+  width: 100%;
+
+  max-width: 1400px;
+
+  margin: auto;
+
+  padding: 0 1.5rem;
+
+  position: relative;
+  z-index: 5;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.awards-heading {
+  text-align: center;
+
+  margin-bottom: 4rem;
+
+  animation: fadeUp 1s ease;
+}
+
+.awards-tag {
+  display: inline-block;
+
+  padding: 0.8rem 1.6rem;
+
+  border-radius: 999px;
+
+  background: rgba(250,204,21,0.12);
+
+  border: 2px solid #facc15;
+
+  color: #111827;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  margin-bottom: 1.5rem;
+}
+
+.awards-heading h2 {
+  font-size: clamp(2.7rem, 5vw, 5rem);
+
+  font-weight: 900;
+
+  color: #111827;
+
+  line-height: 1.1;
+
+  margin-bottom: 1rem;
+}
+
+.awards-heading h2 span {
+  color: #facc15;
+}
+
+.awards-heading p {
+  max-width: 700px;
+
+  margin: auto;
+
+  color: #6b7280;
+
+  line-height: 2;
+
+  font-size: 1.1rem;
+}
+
+/* =========================
+   SWIPER
+========================= */
+
+.awards-swiper {
+  padding-bottom: 5rem !important;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.award-card {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 30px;
+
+  background: #fff;
+
+  border: 4px solid #000;
+
+  transition: 0.5s ease;
+
+  box-shadow:
+    0 20px 50px rgba(0,0,0,0.08);
+}
+
+.award-card:hover {
+  transform:
+    translateY(-10px);
+
+  box-shadow:
+    0 35px 80px rgba(250,204,21,0.28);
+}
+
+/* =========================
+   BORDER
+========================= */
+
+.award-border {
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: 30px;
+
+  padding: 2px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #facc15,
+      transparent
+    );
+
+  background-size: 300% 300%;
+
+  animation: borderMove 4s linear infinite;
+
+  z-index: 1;
+
+  pointer-events: none;
+}
+
+/* =========================
+   MOVING LINE
+========================= */
+
+.moving-line {
+  position: absolute;
+
+  top: 0;
+  left: -100%;
+
+  width: 100%;
+  height: 5px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #facc15,
+      transparent
+    );
+
+  z-index: 10;
+
+  animation: moveLine 2s linear infinite;
+}
+
+/* =========================
+   SHINE
+========================= */
+
+.card-shine {
+  position: absolute;
+
+  top: -120%;
+  left: -120%;
+
+  width: 220%;
+  height: 220%;
+
+  background:
+    linear-gradient(
+      120deg,
+      transparent,
+      rgba(255,255,255,0.45),
+      transparent
+    );
+
+  transform: rotate(25deg);
+
+  transition: 1s;
+
+  z-index: 2;
+}
+
+.award-card:hover .card-shine {
+  top: 100%;
+  left: 100%;
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.award-image-wrap {
+  position: relative;
+
+  overflow: hidden;
+
+  border-bottom: 4px solid #000;
+
+  z-index: 3;
+}
+
+.award-image {
+  width: 100%;
+
+  height: 420px;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.8s ease,
+    filter 0.5s ease;
+}
+
+.award-card:hover .award-image {
+  transform: scale(1.08);
+
+  filter: brightness(1.05);
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.award-content {
+  position: relative;
+
+  z-index: 3;
+
+  padding: 2rem;
+
+  text-align: center;
+
+  background: #fff;
+}
+
+.award-icon {
+  width: 70px;
+  height: 70px;
+
+  margin: auto auto 1rem;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #facc15,
+      #fbbf24
+    );
+
+  border: 3px solid #000;
+
+  color: #111827;
+
+  font-size: 1.7rem;
+  font-weight: 900;
+
+  box-shadow:
+    0 15px 35px rgba(250,204,21,0.35);
+
+  animation: bounceIcon 2s infinite;
+}
+
+.award-content h3 {
+  font-size: 1.5rem;
+
+  font-weight: 800;
+
+  color: #111827;
+
+  margin-bottom: 0.5rem;
+}
+
+.award-content p {
+  color: #6b7280;
+
+  line-height: 1.7;
+}
+
+/* =========================
+   PAGINATION
+========================= */
+
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+
+  background: #d1d5db;
+
+  opacity: 1;
+
+  transition: 0.4s ease;
+}
+
+.swiper-pagination-bullet-active {
+  width: 38px;
+
+  border-radius: 999px;
+
+  background: #facc15;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes moveLine {
+
+  0% {
+    left: -100%;
+  }
+
+  100% {
+    left: 100%;
+  }
+}
+
+@keyframes borderMove {
+
+  0% {
+    background-position: 0% 50%;
+  }
+
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes bounceIcon {
+
+  0%,100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes glowMove {
+
+  0%,100% {
+    transform: translate(0,0);
+  }
+
+  50% {
+    transform: translate(40px,40px);
+  }
+}
+
+@keyframes glowMove2 {
+
+  0%,100% {
+    transform: translate(0,0);
+  }
+
+  50% {
+    transform: translate(-40px,-40px);
+  }
+}
+
+@keyframes fadeUp {
+
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1024px) {
+
+  .award-image {
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .awards-section {
+    padding: 5rem 0;
+  }
+
+  .awards-heading h2 {
+    font-size: 2.5rem;
+  }
+
+  .award-image {
+    height: 320px;
+  }
+
+  .award-content {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .awards-heading h2 {
+    font-size: 2rem;
+  }
+
+  .awards-heading p {
+    font-size: 1rem;
+  }
+
+  .award-image {
+    height: 280px;
+  }
+
+  .award-content h3 {
+    font-size: 1.3rem;
+  }
+}

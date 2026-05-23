@@ -1,0 +1,109 @@
+
+
+      .admin-sidebar{
+        width:270px;
+        height:100%;
+        background:#0f172a;
+        padding:30px 18px;
+        border-right:1px solid rgba(255,255,255,0.06);
+        display:flex;
+        flex-direction:column;
+        justify-content:flex-start;
+      }
+
+      /* Logo */
+
+      .sidebar-logo{
+        margin-bottom:40px;
+        padding-left:10px;
+      }
+
+      .sidebar-logo h2{
+        color:white;
+        font-size:28px;
+        font-weight:700;
+        letter-spacing:1px;
+      }
+
+      /* Menu */
+
+      .admin-sidebar ul{
+        list-style:none;
+        padding:0;
+      }
+
+      .admin-sidebar ul li{
+        margin-bottom:18px;
+      }
+
+      .admin-sidebar ul li a{
+        display:flex;
+        align-items:center;
+        gap:14px;
+        text-decoration:none;
+        padding:16px 18px;
+        border-radius:16px;
+        font-size:16px;
+        font-weight:500;
+        color:#cbd5e1;
+        transition:0.3s ease;
+        position:relative;
+        overflow:hidden;
+      }
+
+      /* Hover */
+
+      .admin-sidebar ul li a:hover{
+        background:linear-gradient(135deg,#2563eb,#7c3aed);
+        color:white;
+        transform:translateX(5px);
+        box-shadow:0 10px 20px rgba(59,130,246,0.25);
+      }
+
+      /* Active */
+
+      .admin-sidebar ul li a.active{
+        background:linear-gradient(135deg,#2563eb,#7c3aed);
+        color:white;
+        box-shadow:0 10px 20px rgba(59,130,246,0.25);
+      }
+
+      .admin-sidebar ul li a.active::before{
+        content:'';
+        position:absolute;
+        left:0;
+        top:0;
+        width:5px;
+        height:100%;
+        background:white;
+        border-radius:0 10px 10px 0;
+      }
+
+      /* Responsive */
+
+      @media(max-width:900px){
+
+        .admin-sidebar{
+          width:100%;
+          height:auto;
+          padding:15px;
+          border-right:none;
+          border-bottom:1px solid rgba(255,255,255,0.08);
+        }
+
+        .sidebar-logo{
+          display:none;
+        }
+
+        .admin-sidebar ul{
+          display:flex;
+          gap:10px;
+          overflow-x:auto;
+        }
+
+        .admin-sidebar ul li{
+          margin-bottom:0;
+          min-width:max-content;
+        }
+
+      }
