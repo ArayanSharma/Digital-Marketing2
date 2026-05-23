@@ -1,31 +1,35 @@
-import Navbar from './Components/Navbar'
+import React from 'react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+// Layout Components
+import UserLayout from './Layouts/UserLayout';
 
-import Home from './Page/Home'
-import UserLayout from './Layouts/Userslayout'
-import About from './Page/About'
-import Services from './Page/Services'
-import Contact from './Page/Contact'
-import Blog from './Page/Blog'
-import Career from './Page/Career'
-import Portfolio from './Page/Portfolio'
+// Page Components
+import Home from './Page/Home';
+import About from './Page/About';
+import Services from './Page/Services';
+import Contact from './Page/Contact';
+import Blog from './Page/Blog';
+import Career from './Page/Career';
+import Portfolio from './Page/Portfolio';
 
-// Admin imports
+// Admin Components
 import AdminLogin from './admin/AdminLogin';
 import AdminDashboard from './admin/AdminDashboard';
+import AdminPrivateRoute from './admin/AdminPrivateRoute';
 import ReviewDetails from './admin/ReviewDetails';
 import ContactDetails from './admin/ContactDetails';
-import AdminPrivateRoute from './admin/AdminPrivateRoute';
 
-import React from 'react'
-
-
+/**
+ * App Component
+ * Main routing configuration for user and admin sections
+ */
 const App = () => {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<UserLayout />}> 
+        {/* User Routes */}
+        <Route path="/" element={<UserLayout />}>
           <Route index element={<Home />} />
           <Route path="about" element={<About />} />
           <Route path="services" element={<Services />} />
@@ -45,7 +49,7 @@ const App = () => {
         </Route>
       </Routes>
     </BrowserRouter>
-  )
-}
+  );
+};
 
-export default App
+export default App;

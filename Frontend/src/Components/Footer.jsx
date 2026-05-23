@@ -1,3 +1,4 @@
+// React Icons
 import {
   FaFacebookF,
   FaTwitter,
@@ -7,76 +8,82 @@ import {
   FaArrowRight,
   FaPhoneAlt,
   FaEnvelope,
-  FaMapMarkerAlt,
-} from "react-icons/fa";
+  FaMapMarkerAlt
+} from 'react-icons/fa';
 
-import bgImg from "../assets/13th.webp";
-import logo from "../assets/logo.webp";
+// Assets
+import bgImg from '../assets/13th.webp';
+import logo from '../assets/logo.webp';
+import i1 from '../assets/google.png';
+import i2 from '../assets/g10.webp';
+import i3 from '../assets/g2.webp';
+import i4 from '../assets/g3.webp';
+import i5 from '../assets/g4.webp';
+import i6 from '../assets/g5.webp';
+import i7 from '../assets/g6.webp';
 
-import i1 from "../assets/google.png";
-import i2 from "../assets/g10.webp";
-import i3 from "../assets/g2.webp";
-import i4 from "../assets/g3.webp";
-import i5 from "../assets/g4.webp";
-import i6 from "../assets/g5.webp";
-import i7 from "../assets/g6.webp";
-
+/**
+ * Footer Component
+ * Displays company information, service links, useful links, and social media
+ */
 export default function FooterSection() {
+  // Service categories
   const services1 = [
-    "Static Website Designing",
-    "Dynamic Website Designing",
-    "Ecommerce Website Designing",
-    "Custom Website Designing",
-    "Wordpress Website Designing",
-    "Landing Page Designing",
-    "MLM Website Designing",
+    'Static Website Designing',
+    'Dynamic Website Designing',
+    'Ecommerce Website Designing',
+    'Custom Website Designing',
+    'Wordpress Website Designing',
+    'Landing Page Designing',
+    'MLM Website Designing'
   ];
 
   const services2 = [
-    "PHP Website Development",
-    "Ecommerce Website Development",
-    "Custom Website Development",
-    "MLM Software Development",
-    "Multi Vendor Ecommerce Website",
+    'PHP Website Development',
+    'Ecommerce Website Development',
+    'Custom Website Development',
+    'MLM Software Development',
+    'Multi Vendor Ecommerce Website'
   ];
 
   const services3 = [
-    "Mobile App Development",
-    "Android App development",
-    "IOS App Development",
-    "Native App development",
-    "Hybrid App development",
+    'Mobile App Development',
+    'Android App development',
+    'IOS App Development',
+    'Native App development',
+    'Hybrid App development'
   ];
 
   const services4 = [
-    "Search Engine Optimization",
-    "Google Business Listing SEO",
-    "Local SEO",
-    "Google Ads",
-    "Performance Marketing",
-    "Facebook Marketing",
-    "Instagram Marketing",
-    "Google Promotion",
+    'Search Engine Optimization',
+    'Google Business Listing SEO',
+    'Local SEO',
+    'Google Ads',
+    'Performance Marketing',
+    'Facebook Marketing',
+    'Instagram Marketing',
+    'Google Promotion'
   ];
 
+  // Footer navigation links
   const usefulLinks = [
-    "Terms and Conditions",
-    "Privacy Policy",
-    "Policy",
-    "Feedback",
-    "Career",
-    "Sitemap",
-    "Pay Online",
+    'Terms and Conditions',
+    'Privacy Policy',
+    'Policy',
+    'Feedback',
+    'Career',
+    'Sitemap',
+    'Pay Online'
   ];
 
   const quickLinks = [
-    "Home",
-    "About us",
-    "Portfolio",
-    "Blog",
-    "FAQ",
-    "Payment Option",
-    "Contact us",
+    'Home',
+    'About us',
+    'Portfolio',
+    'Blog',
+    'FAQ',
+    'Payment Option',
+    'Contact us'
   ];
 
   const lineAnimation = `
